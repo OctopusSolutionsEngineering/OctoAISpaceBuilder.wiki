@@ -1,5 +1,3 @@
-Space Builder:
-
 Base URL: https://spacebuilder-hweqdqezbrd3cbgf.eastus-01.azurewebsites.net/
 
 ## Create Plan
