@@ -4,7 +4,7 @@ Base URL: https://spacebuilder-hweqdqezbrd3cbgf.eastus-01.azurewebsites.net/
 
 ## Create Plan
 
-* POST /api/terraformplan
+POST /api/terraformplan
 
 Headers:
 
@@ -48,7 +48,7 @@ Headers:
 
 ## Apply Plan
 
-* POST /api/terraformapply
+POST /api/terraformapply
 
 Headers:
 
