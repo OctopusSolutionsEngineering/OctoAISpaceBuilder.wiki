@@ -14,6 +14,7 @@ Headers:
 
 ### Example Body
 
+```json
 {
   "data": {
     "type": "terraformplan",
@@ -24,9 +25,11 @@ Headers:
     }
   }
 }
+```
 
 ### Example Response
 
+```json
 {
     "data": {
         "id": "1c0a73ff-a66e-4f6c-8878-1c40631b1c0d",
@@ -41,6 +44,7 @@ Headers:
         }
     }
 }
+```
 
 ## Apply Plan
 
@@ -56,7 +60,7 @@ Headers:
 
 plan_id is the ID returned from the Create Plan step.
 
-```
+```json
 {
   "data": {
     "type": "terraformapply",
@@ -71,7 +75,7 @@ plan_id is the ID returned from the Create Plan step.
 
 ### Example Response
 
-```
+```json
 {
     "data": {
         "id": "8c9816d1-acb0-438c-b798-7a3e2bfc894d",
