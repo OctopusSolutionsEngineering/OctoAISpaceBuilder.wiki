@@ -19,7 +19,6 @@ Headers:
   "data": {
     "type": "terraformplan",
     "attributes": {
-      "server": "https://mattc.octopus.app",
       "space_id": "Spaces-282",
       "configuration": "provider \"octopusdeploy\" {\n  space_id = \"${trimspace(var.octopus_space_id)}\"\n}\n\nterraform {\n\n  required_providers {\n    octopusdeploy = { source = \"OctopusDeploy/octopusdeploy\", version = \"1.3.8\" }\n  }\n  required_version = \">= 1.6.0\"\n}\n\nvariable \"octopus_space_id\" {\n  type        = string\n  nullable    = false\n  sensitive   = false\n  description = \"The ID of the Octopus space to populate.\"\n}\n\ndata \"octopusdeploy_project_groups\" \"my_project_group\" {\n  ids          = null\n  partial_name = \"My Project Group\"\n  skip         = 0\n  take         = 1\n}\n\nresource \"octopusdeploy_project_group\" \"my_project_group\" {\n  count = length(data.octopusdeploy_project_groups.my_project_group.project_groups) == 0 ? 1 : 0\n  name = \"My Project Group\"\n}\n"
     }
